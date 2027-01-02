@@ -46,6 +46,15 @@ Trate tudo neste repositório como público: arquivos, mensagens de commit, bran
 - Título, descrição, Open Graph e URL canônica (`https://meralto.com.br`) em cada página.
 - Animação só com GSAP, discreta. Sem scroll-jacking ou parallax pesado. Respeite `prefers-reduced-motion` com `gsap.matchMedia`.
 
+## Código
+
+- `npm run dev`, `npm run build` (inclui a checagem de tipos), `npm run preview`, `npm run lint` e `npm run format`.
+- A CSP só existe no build: confira scripts e estilos com `build` e `preview`, não com `dev`.
+- `src/data/site.ts`: navegação, e-mail e slogan. `src/layouts/Base.astro`: metadados, header e footer de toda página.
+- `src/styles/global.css`: tokens da marca. As cores padrão do Tailwind foram removidas de propósito.
+- Cada página vira um `.html`, servido sem barra final.
+- `overrides` no `package.json` corrige falhas em dependências do Astro. Remova quando o Astro atualizar o `svgo`.
+
 ## Fluxo de trabalho
 
 - Uma etapa por branch e um PR por etapa. A descrição traz o que mudou, prints em 390 px e 1440 px e os `[A DEFINIR]`.

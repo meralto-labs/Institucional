@@ -1,0 +1,30 @@
+---
+import { buttonVariants } from "@/components/ui/button";
+import Base from "@/layouts/Base.astro";
+---
+
+<Base
+  titulo="Meralto | Engenharia cloud e cibersegurança"
+  descricao="Empresa brasileira de engenharia cloud e cibersegurança para pequenas e médias organizações que usam a nuvem da Microsoft."
+>
+  {/* Só a abertura, para validar a base. A página completa vem na etapa 4. */}
+  <section data-tema="escuro">
+    <div class="conteudo py-20 md:py-32">
+      <h1 lang="en" class="max-w-[12ch] text-display">
+        Building a <span class="text-rose">secure future.</span>
+      </h1>
+      <p class="mt-8 max-w-[46ch] text-subtitulo">
+        A Meralto é uma empresa brasileira de engenharia cloud e cibersegurança
+        para pequenas e médias organizações que usam a nuvem da Microsoft.
+      </p>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="/servicos/auditoria-de-identidade" class={buttonVariants()}>
+          Conhecer a auditoria
+        </a>
+        <a href="/contato" class={buttonVariants({ variant: "outline" })}>
+          Pedir uma proposta
+        </a>
+      </div>
+    </div>
+  </section>
+</Base>

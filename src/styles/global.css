@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+/* Inter 4, servida pelo próprio site. O eixo opsz ajusta o desenho das letras
+   ao tamanho: aberto no texto, compacto nos títulos. */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("@fontsource-variable/inter/files/inter-latin-opsz-normal.woff2")
+    format("woff2-variations");
+}
+
+/* Arial com as medidas da Inter, para o texto não saltar quando ela carrega. */
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans"), local("Arimo");
+  size-adjust: 107.12%;
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+}
+
+/* As cores padrão do Tailwind saem: só existem as da marca (DESIGN.md). */
+@theme {
+  --color-*: initial;
+  --font-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+
+  --font-sans: "Inter", "Inter Fallback", Arial, sans-serif;
+
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-rose: #ff2056;
+  --color-rose-texto: #ad0d36;
+  --color-graphite: #202020;
+  --color-soft-white: #faf7f5;
+  --color-painel: #292929;
+
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+
+  /* Títulos grandes: Semibold ou Bold, com espacejamento negativo. */
+  --text-display: clamp(2.75rem, 1.55rem + 5.4vw, 6rem);
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.04em;
+  --text-display--font-weight: 700;
+
+  --text-titulo: clamp(2rem, 1.35rem + 2.9vw, 4rem);
+  --text-titulo--line-height: 1.08;
+  --text-titulo--letter-spacing: -0.035em;
+  --text-titulo--font-weight: 700;
+
+  --text-destaque: clamp(1.5rem, 1.25rem + 1.1vw, 2.25rem);
+  --text-destaque--line-height: 1.2;
+  --text-destaque--letter-spacing: -0.025em;
+  --text-destaque--font-weight: 600;
+
+  --text-subtitulo: clamp(1.25rem, 1.13rem + 0.55vw, 1.625rem);
+  --text-subtitulo--line-height: 1.42;
+  --text-subtitulo--letter-spacing: -0.012em;
+
+  --text-corpo: 1.125rem;
+  --text-corpo--line-height: 1.6;
+
+  --text-apoio: 1rem;
+  --text-apoio--line-height: 1.55;
+
+  --text-meta: 0.9375rem;
+  --text-meta--line-height: 1.5;
+}
+
+/* Papéis de cor. Uma seção com data-tema="escuro" troca todos de uma vez, e os
+   componentes não precisam saber em que fundo estão. */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-border: var(--border);
+  --color-link: var(--link);
+}
+
+@layer base {
+  :root,
+  [data-tema="claro"] {
+    --background: var(--color-soft-white);
+    --foreground: var(--color-graphite);
+    --muted-foreground: rgb(32 32 32 / 0.76);
+    --primary: var(--color-graphite);
+    --primary-foreground: var(--color-soft-white);
+    --border: rgb(32 32 32 / 0.16);
+    --link: var(--color-rose-texto);
+    color-scheme: light;
+  }
+
+  [data-tema="escuro"] {
+    --background: var(--color-graphite);
+    --foreground: var(--color-soft-white);
+    --muted-foreground: #b8b4b5;
+    --primary: var(--color-soft-white);
+    --primary-foreground: var(--color-graphite);
+    --border: rgb(250 247 245 / 0.2);
+    --link: var(--color-soft-white);
+    color-scheme: dark;
+  }
+
+  [data-tema] {
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    background-color: var(--color-graphite);
+    font-family: var(--font-sans);
+    font-synthesis: none;
+    text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    scrollbar-color: #b8b4b5 var(--color-graphite);
+  }
+
+  body {
+    font-size: var(--text-corpo);
+    line-height: var(--text-corpo--line-height);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: var(--color-rose-texto);
+    color: var(--color-soft-white);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-rose);
+    outline-offset: 4px;
+  }
+}
+
+/* scripting: com JavaScript. noscript: sem JavaScript. */
+@custom-variant scripting (@media (scripting: enabled));
+@custom-variant noscript (@media (scripting: none));
+
+/* Largura e margens comuns a todas as seções. */
+@utility conteudo {
+  width: 100%;
+  max-width: 90rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 5vw, 4.5rem);
+}
+
+/* Link de navegação: o traço Rose marca a página atual e o ponteiro. */
+@utility link-navegacao {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.5em;
+  transition: text-decoration-color 160ms ease-out;
+
+  &:hover,
+  &[aria-current="page"] {
+    text-decoration-color: var(--color-rose);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -34,7 +34,7 @@ spacing:
 
 > Origem: Brand-Kit, commit `b0acbd6`. Arquivos: `01_Meralto_Brand_System_V2.1.md`, `04_Referencias_Layout.md`, `Meralto_Brand_Guidelines_V2.1.html`, `design-tokens.css` e `editorial-layout.css`.
 > As seções abaixo registram o que o Brand-Kit define. O que foi derivado para o site está separado em **Aplicação no site**.
-> Tamanhos de fonte para telas e o arquivo `.impeccable/design.json` entram na etapa 3, quando houver código.
+> Os valores usados no código ficam em `src/styles/global.css`. O arquivo `.impeccable/design.json` entra na revisão final, com as páginas prontas.
 
 ## Overview
 
@@ -174,6 +174,25 @@ Superfície Graphite sobre fundo claro, com raio de 12 px e itens separados por 
 ## Aplicação no site
 
 Decisões derivadas das regras acima, aprovadas em 02/01/2027. Nenhuma acrescenta cor ou fonte.
+
+### Tamanhos de texto
+
+| Nome | Tamanho | Peso | Uso |
+| --- | --- | --- | --- |
+| `text-display` | 44 a 96 px | Bold | Título da página |
+| `text-titulo` | 32 a 64 px | Bold | Título de seção |
+| `text-destaque` | 24 a 36 px | Semibold | Itens de lista em destaque |
+| `text-subtitulo` | 20 a 26 px | Regular | Texto de abertura |
+| `text-corpo` | 18 px | Regular | Texto corrido |
+| `text-apoio` | 16 px | Regular ou Medium | Navegação, botões e apoio |
+| `text-meta` | 15 px | Regular | Notas do footer |
+
+### Regras de interface
+
+- **Temas:** `data-tema="claro"` ou `data-tema="escuro"` em cada seção troca fundo, texto, linhas, botões e links juntos.
+- **Passagem do ponteiro:** o botão principal fica #AD0D36 com texto Soft White, nos dois fundos. Links de navegação ganham um traço Rose, que também marca a página atual.
+- **Botões:** 52 px de altura e raio de 8 px. No header, 44 px.
+- **Linhas:** sempre alinhadas à margem do conteúdo.
 
 - **Botão principal:** Graphite com texto Soft White em fundo claro, e Soft White com texto Graphite em fundo escuro. Um botão Rose não atinge 4,5 com nenhuma das duas cores de texto.
 - **Links em texto:** #AD0D36 em fundo claro e Soft White em fundo escuro, sempre sublinhados.

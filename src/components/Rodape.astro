@@ -1,0 +1,71 @@
+---
+import logoEscuro from "@/assets/marca/Logotipo_horizontal_escuro.svg?url";
+import { navegacao, site } from "@/data/site";
+
+interface Props {
+  atual: string;
+}
+
+const { atual } = Astro.props;
+const links = [
+  ...navegacao,
+  { rotulo: "Política de privacidade", href: "/privacidade" },
+];
+---
+
+<footer data-tema="escuro">
+  <div class="conteudo">
+    <div class="grid gap-x-8 gap-y-12 border-t pt-14 pb-16 md:grid-cols-12 md:pt-20 md:pb-24">
+      <div class="md:col-span-6 lg:col-span-7">
+        <img
+          src={logoEscuro}
+          alt="Meralto"
+          width="1523"
+          height="233"
+          class="h-auto w-46"
+          loading="lazy"
+        />
+        <p lang="en" class="mt-6 text-corpo font-semibold">
+          {site.slogan}
+        </p>
+      </div>
+
+      <nav
+        id="navegacao-rodape"
+        aria-label="Rodapé"
+        class="md:col-span-3 lg:col-span-3"
+      >
+        <ul class="text-apoio md:-mt-2">
+          {links.map((item) => (
+            <li>
+              <a
+                href={item.href}
+                class="link-navegacao"
+                aria-current={item.href === atual ? "page" : undefined}
+              >
+                {item.rotulo}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <div class="text-apoio md:col-span-3 md:-mt-2 lg:col-span-2">
+        <a href={`mailto:${site.email}`} class="link-navegacao">
+          {site.email}
+        </a>
+      </div>
+    </div>
+
+    <p class="border-t py-8 text-meta text-muted-foreground *:max-w-[70ch] md:flex md:justify-between md:gap-12">
+      <span class="block">
+        Microsoft, Azure, Entra, Microsoft 365, Defender, Intune e Purview são
+        marcas do grupo de empresas Microsoft. A Meralto é uma empresa
+        independente.
+      </span>
+      <span class="mt-4 block shrink-0 md:mt-0">
+        © {new Date().getFullYear()} Meralto
+      </span>
+    </p>
+  </div>
+</footer>
