@@ -1,12 +1,12 @@
-# Mapa do site e rascunho dos textos
+# Mapa do site e textos
 
-Etapa 2, para aprovação. Nenhum texto daqui está publicado.
+Textos aprovados em 02/01/2027, com exceção da política de privacidade, que segue em rascunho.
 
 Marcas usadas:
 
-- **[aprovado]**: texto da Auditoria de Identidade, reproduzido sem alteração.
+- **[aprovado]**: texto da Auditoria de Identidade fornecido pelo responsável.
 - **[marca]**: frase que já existe no Brand-Kit.
-- **[rascunho]**: texto novo, precisa da sua aprovação.
+- **[rascunho]**: texto que ainda precisa de aprovação.
 - `[A DEFINIR: …]`: falta informação.
 
 ## Direção
@@ -32,7 +32,7 @@ Marcas usadas:
 
 **Footer:** logo, slogan "Building a secure future." [marca], links das páginas, e-mail contato@meralto.com.br e a nota abaixo. Sem links para redes sociais, até você informar os endereços.
 
-> Microsoft, Azure, Entra, Microsoft 365, Defender, Intune e Purview são marcas do grupo de empresas Microsoft. A Meralto é uma empresa independente. [rascunho]
+> Microsoft, Azure, Entra, Microsoft 365, Defender, Intune e Purview são marcas do grupo de empresas Microsoft. A Meralto é uma empresa independente.
 
 ---
 
@@ -47,7 +47,7 @@ Fundo Graphite. Título à esquerda em duas linhas, a segunda em Rose. A linha d
 
 > # Building a secure future. [marca]
 >
-> A Meralto é uma empresa brasileira de engenharia cloud e cibersegurança para pequenas e médias organizações que usam a nuvem da Microsoft. [rascunho]
+> A Meralto é uma empresa brasileira de engenharia cloud e cibersegurança para pequenas e médias organizações que usam a nuvem da Microsoft.
 >
 > Botão: **Conhecer a auditoria** · Link: Pedir uma proposta
 
@@ -60,17 +60,17 @@ Fundo Soft White. Frase em escala grande, com o parágrafo deslocado para a dire
 > ## Confiança não se presume. Se constrói. [marca]
 >
 > Segurança precisa fazer parte da arquitetura, desde a primeira decisão. [marca]
-> Quem pode entrar, com qual permissão e por quanto tempo são decisões de projeto. Quando ninguém as toma, a configuração padrão decide. [rascunho]
+> Quem pode entrar, com qual permissão e por quanto tempo são decisões de projeto. Quando ninguém as toma, a configuração padrão decide.
 
 ### 1.3 Microsoft Cloud
 
 Fundo Soft White. Os seis nomes em coluna tipográfica grande, com o Entra ID em destaque e o texto ao lado.
 
-> ## Nosso foco é a nuvem da Microsoft. [rascunho]
+> ## Nosso foco é a nuvem da Microsoft.
 >
 > Entra ID · Microsoft 365 · Azure · Defender · Intune · Purview
 >
-> O Entra ID é a entrada comum a todos eles: confirma quem é o usuário e aplica as regras de acesso. Por isso, nosso trabalho parte da identidade. [rascunho]
+> O Entra ID é a entrada comum a todos eles: confirma quem é o usuário e aplica as regras de acesso. Por isso, nosso trabalho parte da identidade.
 
 ### 1.4 Auditoria de Identidade
 
@@ -92,21 +92,21 @@ Fundo Soft White. Título fixo à esquerda e lista de linhas à direita, sem num
 
 > ## Como trabalhamos
 >
-> **Somente leitura.** Você autoriza o acesso e o escopo é definido antes de começar. Não alteramos nada no ambiente. [rascunho]
+> **Somente leitura.** Você autoriza o acesso e o escopo é definido antes de começar. Não alteramos nada no ambiente.
 >
-> **Evidência.** Cada conclusão se apoia no que foi encontrado no ambiente. [rascunho]
+> **Evidência.** Cada conclusão se apoia no que foi encontrado no ambiente.
 >
-> **Documentação oficial.** As recomendações partem do que a Microsoft publica e mantém. [rascunho]
+> **Documentação oficial.** As recomendações partem do que a Microsoft publica e mantém.
 >
-> **Aprovação humana.** Nenhuma entrega sai sem a revisão e a aprovação de uma pessoa. [rascunho]
+> **Aprovação humana.** Nenhuma entrega sai sem a revisão e a aprovação de uma pessoa.
 
 ### 1.6 Contato
 
 Fundo Graphite, ligado ao footer. O e-mail aparece em tamanho grande e é o próprio link.
 
-> ## Peça uma proposta. [rascunho]
+> ## Peça uma proposta.
 >
-> Conte quantos usuários a organização tem e se o ambiente é somente em nuvem. O valor depende do número de usuários e vai na proposta. [rascunho]
+> Conte quantos usuários a organização tem e se o ambiente é somente em nuvem. O valor depende do número de usuários e vai na proposta.
 >
 > contato@meralto.com.br
 
@@ -117,7 +117,7 @@ Fundo Graphite, ligado ao footer. O e-mail aparece em tamanho grande e é o pró
 **Título da aba:** Auditoria de Identidade no Microsoft Entra ID | Meralto
 **Descrição:** Avaliação somente leitura do Microsoft Entra ID. Relatório com achados, evidências e recomendações por prioridade em até 5 dias úteis.
 
-Todo o texto abaixo é o aprovado. Nenhuma frase foi alterada. Títulos novos estão marcados.
+O texto abaixo é o aprovado, com uma troca autorizada em 02/01/2027, registrada na seção 2.4.
 
 ### 2.1 Abertura
 
@@ -149,7 +149,7 @@ Fundo Soft White. Lista de linhas em duas colunas: o tema à esquerda, em tamanh
 
 ### 2.3 Como funciona
 
-Fundo Soft White. A linha da marca liga quatro nós: Autorização, Coleta, Análise e Relatório [rascunho]. No celular, a linha fica vertical.
+Fundo Soft White. A linha da marca liga quatro nós: Autorização, Coleta, Análise e Relatório. No celular, a linha fica vertical.
 
 > ## Como funciona
 >
@@ -161,11 +161,11 @@ Painel Graphite. Entregáveis à esquerda e prazo à direita, em escala grande.
 
 > ## O que você recebe
 >
-> Relatório em PDF, com resumo executivo, achados com evidências, recomendações por prioridade e o que já está em conformidade, mais uma reunião de apresentação.
+> Relatório em PDF, com resumo executivo, achados com evidências, recomendações por prioridade e o que já segue as recomendações, mais uma reunião de apresentação.
 >
 > **Prazo:** relatório em até 5 dias úteis após a liberação do acesso.
 
-Sugestão, sem alterar o texto: "o que já está em conformidade" pode ser lido como conformidade legal. Uma opção é "o que já segue as recomendações". Só mudo com o seu OK.
+Troca autorizada: "o que já está em conformidade" virou "o que já segue as recomendações", para evitar a leitura de conformidade legal.
 
 ### 2.5 IA com um consultor responsável
 
@@ -183,7 +183,7 @@ Fundo Soft White. Os dois blocos lado a lado, com o mesmo peso visual.
 >
 > Recomendações oficiais da Microsoft e princípios de Zero Trust. A auditoria não constitui certificação. A correção pode ser contratada à parte.
 >
-> ## Para quem é [rascunho, só o título]
+> ## Para quem é
 >
 > Para ambientes somente em nuvem, com um tenant. Ambientes híbridos ficam fora deste serviço.
 
@@ -202,9 +202,9 @@ Repete a seção 1.6, com o assunto do e-mail já preenchido: "Proposta: Auditor
 
 Fundo Graphite.
 
-> # Construir um futuro digital mais seguro. [rascunho, para formalizar]
+> # Construir um futuro digital mais seguro.
 >
-> Usamos tecnologia, engenharia e inteligência para proteger organizações. [rascunho, para formalizar]
+> Usamos tecnologia, engenharia e inteligência para proteger organizações.
 
 ### 3.2 Missão e visão
 
@@ -212,35 +212,35 @@ Fundo Soft White, em dois blocos de larguras diferentes.
 
 > ## Missão
 >
-> Ajudar organizações a construir, proteger, administrar e evoluir seus ambientes tecnológicos por meio de serviços especializados, soluções de engenharia e tecnologias inovadoras. [rascunho, para formalizar]
+> Ajudar organizações a construir, proteger, administrar e evoluir seus ambientes tecnológicos por meio de serviços especializados, soluções de engenharia e tecnologias inovadoras.
 >
 > ## Visão
 >
-> Ser reconhecida pela excelência técnica em engenharia cloud e cibersegurança. [rascunho, para formalizar]
+> Ser reconhecida pela excelência técnica em engenharia cloud e cibersegurança.
 
 O Brand-Kit traz outra versão de missão e visão, também como proposta. Usei a do briefing, que é a mais recente.
 
 ### 3.3 Princípios
 
-Fundo Soft White, em lista de linhas. Os nomes vêm do briefing. As explicações são rascunho e podem sair, se você preferir só os nomes.
+Fundo Soft White, em lista de linhas. Nome em tamanho grande à esquerda e uma frase à direita. A frase mostra o princípio em uso, em vez de defini-lo.
 
 > ## Princípios
 >
-> **Segurança por design.** Segurança faz parte da arquitetura, desde a primeira decisão.
+> **Segurança por design.** Entra no primeiro desenho, não na última revisão.
 >
-> **Privacidade.** O acesso se limita ao que o escopo autoriza.
+> **Privacidade.** O que não precisamos ver, não pedimos para ver.
 >
-> **Excelência técnica.** Recomendações apoiadas em documentação oficial.
+> **Excelência técnica.** Na dúvida, vale a documentação oficial.
 >
-> **Transparência.** Escopo e limites ditos antes de o trabalho começar.
+> **Transparência.** O limite do trabalho é dito antes de ele começar.
 >
-> **Responsabilidade.** Uma pessoa revisa e aprova cada entrega.
+> **Responsabilidade.** Toda entrega tem uma pessoa que responde por ela.
 >
-> **Decisões baseadas em evidências.** O que não foi demonstrado não entra na conclusão.
+> **Decisões baseadas em evidências.** Sem evidência, é só hipótese.
 >
-> **Simplicidade operacional.** Recomendações em ordem de prioridade, para saber por onde começar.
+> **Simplicidade operacional.** Uma boa recomendação cabe na rotina de quem vai aplicá-la.
 >
-> **Evolução contínua.** Ambientes mudam, e a segurança acompanha.
+> **Evolução contínua.** O ambiente muda, e a configuração certa de ontem merece revisão.
 
 ### 3.4 Contato
 
@@ -257,17 +257,17 @@ A página não tem seção sobre o fundador nem foto, por decisão do responsáv
 
 Fundo Graphite, em uma tela só.
 
-> # Peça uma proposta por e-mail. [rascunho]
+> # Peça uma proposta por e-mail.
 >
 > contato@meralto.com.br
 >
-> Para adiantar a proposta, conte: [rascunho]
+> Para adiantar a proposta, conte:
 >
 > - quantos usuários a organização tem no Microsoft 365;
 > - se o ambiente é somente em nuvem ou híbrido;
 > - quem deve participar da conversa.
 >
-> Não envie senhas nem dados de acesso por e-mail. [rascunho]
+> Não envie senhas nem dados de acesso por e-mail.
 
 ---
 
@@ -338,9 +338,9 @@ Fontes consultadas em 31/12/2026: [GitHub Pages, coleta de dados](https://docs.g
 
 Fundo Graphite.
 
-> # Esta página não existe. [rascunho]
+> # Esta página não existe.
 >
-> O endereço pode ter mudado ou sido digitado com erro. [rascunho]
+> O endereço pode ter mudado ou sido digitado com erro.
 >
 > Links: Início · Auditoria de Identidade · Contato
 
@@ -355,4 +355,4 @@ Fundo Graphite.
 | `[A DEFINIR: prazo de guarda]` | Privacidade |
 | `[A DEFINIR: data do lançamento]` | Privacidade |
 
-Para aprovar: propósito, missão, visão, explicações dos princípios, nota de marcas no footer e todos os trechos com [rascunho].
+Falta aprovar: política de privacidade.

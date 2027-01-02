@@ -3,7 +3,7 @@
 <!-- impeccable:product-schema 1 -->
 
 > Fonte: briefing do responsável pela Meralto (31/12/2026) e Brand-Kit no commit `b0acbd6`.
-> Itens marcados com **(rascunho)** aguardam aprovação. Itens com `[A DEFINIR: …]` aguardam informação.
+> Propósito, missão e visão aprovados em 02/01/2027. Itens com `[A DEFINIR: …]` aguardam informação.
 
 ## Platform
 
@@ -17,7 +17,7 @@ Definida pelo responsável: Astro com saída estática, TypeScript, Tailwind e s
 
 **Principal:** quem responde pela tecnologia ou pela gestão de uma pequena ou média organização no Brasil que usa Microsoft 365. Chega ao site para entender o que a Meralto faz, se o serviço se aplica ao seu ambiente e como pedir uma proposta.
 
-O briefing define o público como pequenas e médias organizações no Brasil. O papel da pessoa que visita o site é uma inferência deste documento **(rascunho)**.
+O briefing define o público como pequenas e médias organizações no Brasil. O papel da pessoa que visita o site é uma inferência deste documento.
 
 ## Product Purpose
 
@@ -25,9 +25,9 @@ Site institucional da Meralto, empresa brasileira de cloud engineering & cyberse
 
 Sucesso: o visitante entende em poucos segundos o que a Meralto faz, encontra o escopo e os limites da auditoria sem precisar perguntar e sabe como entrar em contato.
 
-- **Propósito (rascunho):** construir um futuro digital mais seguro, usando tecnologia, engenharia e inteligência para proteger organizações.
-- **Missão (rascunho):** ajudar organizações a construir, proteger, administrar e evoluir seus ambientes tecnológicos por meio de serviços especializados, soluções de engenharia e tecnologias inovadoras.
-- **Visão (rascunho):** ser reconhecida pela excelência técnica em engenharia cloud e cibersegurança.
+- **Propósito:** construir um futuro digital mais seguro, usando tecnologia, engenharia e inteligência para proteger organizações.
+- **Missão:** ajudar organizações a construir, proteger, administrar e evoluir seus ambientes tecnológicos por meio de serviços especializados, soluções de engenharia e tecnologias inovadoras.
+- **Visão:** ser reconhecida pela excelência técnica em engenharia cloud e cibersegurança.
 
 ## Positioning
 

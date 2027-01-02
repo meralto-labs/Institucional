@@ -173,7 +173,7 @@ Superfície Graphite sobre fundo claro, com raio de 12 px e itens separados por 
 
 ## Aplicação no site
 
-Decisões derivadas das regras acima, para aprovação. Nenhuma acrescenta cor ou fonte.
+Decisões derivadas das regras acima, aprovadas em 02/01/2027. Nenhuma acrescenta cor ou fonte.
 
 - **Botão principal:** Graphite com texto Soft White em fundo claro, e Soft White com texto Graphite em fundo escuro. Um botão Rose não atinge 4,5 com nenhuma das duas cores de texto.
 - **Links em texto:** #AD0D36 em fundo claro e Soft White em fundo escuro, sempre sublinhados.
