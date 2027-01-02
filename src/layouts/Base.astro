@@ -1,0 +1,80 @@
+---
+import fonteInter from "@fontsource-variable/inter/files/inter-latin-opsz-normal.woff2?url";
+import Cabecalho from "@/components/Cabecalho.astro";
+import Rodape from "@/components/Rodape.astro";
+import { site } from "@/data/site";
+import "@/styles/global.css";
+
+interface Props {
+  titulo: string;
+  descricao: string;
+  /** Tema do cabeçalho, igual ao da primeira seção da página. */
+  tema?: "claro" | "escuro";
+  indexar?: boolean;
+}
+
+const { titulo, descricao, tema = "escuro", indexar = true } = Astro.props;
+
+const caminho = Astro.url.pathname.replace(/(\/index)?(\.html)?$/, "") || "/";
+const canonica = new URL(caminho, Astro.site);
+const imagem = new URL("/open-graph.png", Astro.site);
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo}</title>
+    <meta name="description" content={descricao} />
+    {indexar ? (
+      <link rel="canonical" href={canonica} />
+    ) : (
+      <meta name="robots" content="noindex" />
+    )}
+
+    <link
+      rel="preload"
+      href={fonteInter}
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192" />
+    <meta
+      name="theme-color"
+      content={tema === "escuro" ? "#202020" : "#FAF7F5"}
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.nome} />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descricao} />
+    <meta property="og:url" content={canonica} />
+    <meta property="og:image" content={imagem} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Meralto. Building a secure future. Cloud engineering & cybersecurity."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <a
+      href="#conteudo"
+      class="sr-only bg-soft-white px-5 py-3 text-apoio font-medium text-graphite focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50"
+    >
+      Pular para o conteúdo
+    </a>
+    <Cabecalho tema={tema} atual={caminho} />
+    <main id="conteudo" tabindex="-1" class="outline-none">
+      <slot />
+    </main>
+    <Rodape atual={caminho} />
+  </body>
+</html>

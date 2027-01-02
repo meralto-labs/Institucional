@@ -1,0 +1,60 @@
+---
+import logoClaro from "@/assets/marca/Logotipo_horizontal_claro.svg?url";
+import logoEscuro from "@/assets/marca/Logotipo_horizontal_escuro.svg?url";
+import { MenuMobile } from "@/components/MenuMobile";
+import { navegacao, site } from "@/data/site";
+
+interface Props {
+  tema: "claro" | "escuro";
+  atual: string;
+}
+
+const { tema, atual } = Astro.props;
+---
+
+<header data-tema={tema}>
+  <div class="conteudo">
+    <div class="flex min-h-20 items-center justify-between gap-6 border-b md:min-h-24">
+      <a href="/" class="shrink-0 py-3" aria-label="Meralto, ir para o início">
+        <img
+          src={tema === "escuro" ? logoEscuro : logoClaro}
+          alt=""
+          width="1523"
+          height="233"
+          class="h-auto w-40 md:w-46"
+        />
+      </a>
+
+      <nav aria-label="Principal" class="max-md:hidden">
+        <ul class="flex gap-10 text-apoio font-medium">
+          {navegacao.map((item) => (
+            <li>
+              <a
+                href={item.href}
+                class="link-navegacao"
+                aria-current={item.href === atual ? "page" : undefined}
+              >
+                {item.rotulo}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <div class="md:hidden">
+        <div class="noscript:hidden">
+          <MenuMobile
+            client:media="(max-width: 47.99rem)"
+            itens={navegacao}
+            atual={atual}
+            email={site.email}
+          />
+        </div>
+        {/* Sem JavaScript, o menu leva à navegação do rodapé. */}
+        <a href="#navegacao-rodape" class="link-navegacao scripting:hidden">
+          Menu
+        </a>
+      </div>
+    </div>
+  </div>
+</header>

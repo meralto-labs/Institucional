@@ -1,0 +1,10 @@
+.agents/
+.astro/
+.claude/
+.codex/
+.impeccable/
+dist/
+package-lock.json
+skills-lock.json
+src/assets/marca/
+*.md
